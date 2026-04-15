@@ -1,0 +1,7 @@
+echo "database.db
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+*.db
+.DS_Store" > .gitignore
