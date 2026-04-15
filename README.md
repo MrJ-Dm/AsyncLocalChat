@@ -1,7 +1,6 @@
-markdown
-# 🚀 AsyncChat — Асинхронный консольный чат
+# 🚀 AsyncLocalChat — Асинхронный консольный чат
 
-**AsyncChat** — это полноценный асинхронный чат с регистрацией и аутентификацией, написанный на Python с использованием `asyncio`, SQLite и JSON. Проект демонстрирует современный подход к сетевым взаимодействиям без использования сторонних библиотек.
+**AsyncLocalChat** — это полноценный асинхронный чат с регистрацией и аутентификацией, написанный на Python с использованием `asyncio`, SQLite и JSON. Проект демонстрирует современный подход к сетевым взаимодействиям без использования сторонних библиотек.
 
 ## ✨ Особенности
 
@@ -28,10 +27,10 @@ markdown
 
 ```bash
 # Клонируйте репозиторий
-git clone https://github.com/ваш-username/asyncchat.git
+git clone https://github.com/ваш-username/AsyncLocalChat.git
 
 # Перейдите в папку проекта
-cd asyncchat
+cd AsyncLocalChat
 
 # Запустите сервер (в одном терминале)
 python server.py
@@ -105,7 +104,7 @@ Bob  >  Привет, Alice!
            Alice  вышел(а) из чату
 📁 Структура проекта
 text
-asyncchat/
+AsyncLocalChat/
 │
 ├── server.py          # Асинхронный сервер
 │   ├── handle_client()    # Обработка клиента
